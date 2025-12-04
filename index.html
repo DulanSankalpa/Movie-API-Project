@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Movieverse — Discover Movies</title>
+  <link rel="stylesheet" href="Asset/css/Style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">🎬 Movieverse</div>
+    <nav>
+      <button id="discoverBtn" class="btn">Discover a Movie</button>
+      <input id="imdbInput" placeholder="Fetch by IMDb ID (e.g. tt1375666)" />
+      <button id="fetchImdbBtn" class="btn small">Go</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="search-area">
+      <div class="search-left">
+        <h1>Find a movie</h1>
+        <form id="searchForm">
+          <input id="searchInput" placeholder="Search by title or keyword (e.g. batman, love, war)" />
+          <select id="searchMode" title="Search mode">
+            <option value="title">Exact Title</option>
+            <option value="keyword">Keyword (multiple results)</option>
+          </select>
+          <button class="btn" type="submit">Search</button>
+        </form>
+
+        <div class="top-rated">
+          <h2>Top Rated Picks</h2>
+          <div id="topList" class="movie-grid"></div>
+        </div>
+      </div>
+
+      <div class="results-right">
+        <h2>Results</h2>
+        <div id="results" class="movie-grid"></div>
+      </div>
+    </section>
+
+    <section id="detailsModal" class="modal hidden" aria-hidden="true">
+      <div class="modal-content" role="dialog" aria-modal="true">
+        <button id="closeModal" class="close">✕</button>
+        <div id="movieDetails"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>Built with OMDb API • Save favorites in your browser</small>
+  </footer>
+
+  <script src="Asset/js/app.js" defer></script>
+</body>
+</html>
